@@ -2,6 +2,8 @@
 
 > Explain how RFID technology works, visualize the mechanism of RFID that is also interactable with accurate simulation, and deep dive.
 
+**CCAVC won the Best Explanation special award** at the Global Virtual Hackathon 2026 and was a finalist in the Senior division.
+
 **Live site:** https://hackathon.minavian.com/ccavc/RFIDtechnology/
 **Checks, running in your browser:** https://hackathon.minavian.com/ccavc/RFIDtechnology/tests/
 
